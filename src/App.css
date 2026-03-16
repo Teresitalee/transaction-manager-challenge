@@ -1,0 +1,13 @@
+.dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot.completed { background-color: #198754; }
+.dot.pending { background-color: #ffc107; }
+.dot.failed { background-color: #dc3545; }
+
+.table-danger-custom {
+  border-left: 4px solid #dc3545 !important;
+}
